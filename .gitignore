@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.swp
+*.swo
+*~
+.DS_Store
+*.yaml
+test_output/
